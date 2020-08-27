@@ -1,1 +1,1 @@
-Welcome to the engine-testing wiki!
+Sidebar on the right is navigation for all pages on this page!
